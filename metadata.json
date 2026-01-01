@@ -1,0 +1,7 @@
+{
+  "name": "Texas AIM - Accessible Instructional Materials System",
+  "description": "A secure evaluation portal for the Texas Education Agency to review and interact with accessible instructional materials including DAISY 3 and EPUB 3 formats, featuring AI-powered text-to-speech and content summarization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
